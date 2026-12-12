@@ -1,0 +1,13 @@
+.env*
+.vercel/
+.venv/
+__pycache__/
+.pytest_cache/
+tests/
+tmp/
+dist/
+docs/
+scripts/
+data/
+*.db
+*.pdf

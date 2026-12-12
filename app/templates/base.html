@@ -1,0 +1,21 @@
+{% from 'icons.html' import icon %}
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf|default('') }}">
+  <title>{% block title %}Đơn hàng · Orderly{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css?v=2">
+  <script src="/static/app.js?v=2" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Đến nội dung chính</a>
+<header class="app-header"><div class="header-inner">
+  <a class="brand" href="/" aria-label="Orderly - Trang chủ"><span class="brand-symbol">{{ icon('box',23) }}</span>orderly<span class="brand-period">.</span></a>
+  <nav class="main-nav" aria-label="Điều hướng chính"><a class="nav-link active" href="/" aria-current="page">{{ icon('grid',17) }} Đơn hàng</a><a class="nav-link" href="/docs" target="_blank" rel="noopener">{{ icon('code',18) }} Tài liệu API <span class="external-mark">↗</span></a></nav>
+  <div class="header-account"><span class="account-avatar">AD</span><span class="account-name">Quản trị viên<small>Poly Workspace</small></span><button class="logout-button" id="logout" aria-label="Đăng xuất" title="Đăng xuất">{{ icon('logout',20) }}<span>Đăng xuất</span></button></div>
+</div></header>
+<main id="main-content" class="main-container">{% block content %}{% endblock %}</main>
+<footer class="app-footer"><span><span class="footer-dot"></span> Orderly · Điều phối đơn hàng</span><span>ITA203 <span class="footer-divider">/</span> Phát triển ứng dụng AI với Python</span></footer>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>

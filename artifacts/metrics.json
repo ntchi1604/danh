@@ -1,0 +1,66 @@
+{
+  "dataset_source": "Original synthetic Vietnamese examples; educational demonstration only",
+  "dataset_sha256": "d8591644ea64cde24ac98b749a3e8380f13c0ea132543f515fba4d02aa56893b",
+  "train_size": 1603,
+  "test_size": 52,
+  "random_state": 42,
+  "sklearn_version": "1.9.1",
+  "labels": [
+    "High",
+    "Medium",
+    "Low"
+  ],
+  "accuracy": 1.0,
+  "classification_report": {
+    "High": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "Medium": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "Low": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 52.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 52.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      20
+    ]
+  ],
+  "label_policy": "Requested delivery <=24h: High; 2-7 days: Medium; >7 days: Low. Explicit urgent handling, deferral and negation also inform labels.",
+  "limitations": "Synthetic template-expanded training and authored holdout share domain vocabulary. Not evidence of real-world accuracy; no probability calibration. Relative durations only; no calendar-date resolution."
+}

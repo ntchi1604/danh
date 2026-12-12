@@ -1,0 +1,12 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-*
+.vercel/
+tmp/
+dist/
+
+/ITA203-Assignment.pdf
